@@ -1,0 +1,10 @@
+1. The Pragmatic Programmer - Andrew Hunt
+2. Clean Code - Robert C. Martin
+3. Python Crash Course - Eric Matthes
+4. Automate the Boring Stuff - Al Sweigart
+5. Introduction to Algorithms - Thomas H. Cormen
+6. Think Python - Allen B. Downey
+7. Data Structures and Algorithms in Python - Goodrich, Tamassia, Goldwasser
+8. Head First Design Patterns - Eric Freeman
+9. Artificial Intelligence: A Modern Approach - Stuart Russell, Peter Norvig
+10. Computer Networking: A Top-Down Approach - James F. Kurose, Keith W. Ross
